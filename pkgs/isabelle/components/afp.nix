@@ -1,13 +1,13 @@
-{ pkgs, stdenvNoCC, lib, isabelle }:
+{ pkgs, stdenv, stdenvNoCC, lib, isabelle }:
 
 stdenvNoCC.mkDerivation rec {
   pname = "AFP";
-  version = "2025-2";
+  version = "2026";
 
   src = pkgs.fetchhg {
-    url = "https://foss.heptapod.net/isa-afp/afp-2025-2";
-    rev = "d73fde1397faa1257158b1f704d42975616d2d3f";
-    sha256 = "sha256-xbWPBv0RpPXJ5qccmLk+u5AHIyOUOJ1jDaze88Nu0yw=";
+    url = "https://foss.heptapod.net/isa-afp/afp-2026";
+    rev = "f6e416b4529150bcbb01bf3b9e70135a235525a3";
+    sha256 = "sha256-4Nbp1D7+SIFQTFMWDrnAr12IGwfAuYlt0wBjoaAvCKc=";
   };
 
   dontConfigure = true;
@@ -17,7 +17,7 @@ stdenvNoCC.mkDerivation rec {
   installPhase = ''
     runHook preInstall
 
-    dir=$out/${isabelle.dirname}/contrib/${pname}-${version}
+    dir=$out/${import ../contrib-dir.nix { inherit stdenv isabelle; }}/${pname}-${version}
     mkdir -p $dir
     cp -r thys/* $dir/
     rm -rf $dir/Go/test

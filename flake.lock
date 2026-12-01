@@ -16,26 +16,26 @@
         "type": "github"
       }
     },
-    "nixpkgs-unstable": {
+    "nixpkgs-isabelle": {
       "locked": {
-        "lastModified": 1791456040,
-        "narHash": "sha256-H83yz/do+hjOO0uujHyH8RgtIQP2v7Mw+cLwcZK/xKc=",
-        "owner": "NixOS",
+        "lastModified": 1793200538,
+        "narHash": "sha256-a7iOC+5nC9PjlTrI2KBOljzL1QicmWnynJSE0UmL8gQ=",
+        "owner": "jvanbruegge",
         "repo": "nixpkgs",
-        "rev": "e7439b6b14ad3cc35d05608ebca9bce01a25f5f8",
+        "rev": "a7c9560406798e4e2db0082426c4a52f86be5a4a",
         "type": "github"
       },
       "original": {
-        "owner": "NixOS",
-        "ref": "nixos-unstable",
+        "owner": "jvanbruegge",
         "repo": "nixpkgs",
+        "rev": "a7c9560406798e4e2db0082426c4a52f86be5a4a",
         "type": "github"
       }
     },
     "root": {
       "inputs": {
         "nixpkgs": "nixpkgs",
-        "nixpkgs-unstable": "nixpkgs-unstable"
+        "nixpkgs-isabelle": "nixpkgs-isabelle"
       }
     }
   },
